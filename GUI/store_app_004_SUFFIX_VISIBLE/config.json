@@ -1,0 +1,13 @@
+{
+    "db": {
+        "host": "localhost",
+        "port": 3306,
+        "user": "store_gui_004",
+        "password": "Gui@004123",
+        "database": "online_store_004"
+    },
+    "ui": {
+        "appearance_mode": "System",
+        "color_theme": "blue"
+    }
+}
